@@ -16,7 +16,7 @@ Recommended editor is VS Code ([https://code.visualstudio.com/](https://code.vis
 To generate the software documentation from Python **DocString** ([https://peps.python.org/pep-0257/](https://peps.python.org/pep-0257/)) present in the source code, we use sphinx. The sphinx configuration is present in `docs/sphinx` directory in the repository.
 
 > `cd docs/sphinx`<br>
-> `pip -U install sphinx`<br>
+> `pip install -U sphinx`<br>
 > `make html`
 
 ## Code style
