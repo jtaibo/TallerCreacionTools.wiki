@@ -27,6 +27,6 @@ Suggested style conventions:
 * Method, attribute, function names: **camelCase** starting with lowercase
 * Local variables: **snake_case**, lowercase separated by underscore (_)
 
-About text formatting, we follow the rules defined in the .editorconfig file present in our repository.
+About text formatting, we follow the rules defined in the `.editorconfig` file present in our repository.
 
 For other considerations, not stated above, we propose to follow the **PEP 8 – Style Guide for Python Code** ([https://peps.python.org/pep-0008/](https://peps.python.org/pep-0008/)).
