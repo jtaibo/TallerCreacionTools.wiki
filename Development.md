@@ -21,4 +21,10 @@ To generate the software documentation from Python **DocString** ([https://peps.
 
 ## Code style
 
+Suggested style conventions:
+
+Class names: camel case starting with uppercase
+Method, attribute, function names: camel case starting with lowercase
+Local variables: lowercase separated by underscore (_)
+
 We propose to follow the **PEP 8 – Style Guide for Python Code** ([https://peps.python.org/pep-0008/](https://peps.python.org/pep-0008/))
