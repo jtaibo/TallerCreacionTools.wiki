@@ -1,6 +1,6 @@
 # Development
 
-Developer installer sets `PYTHONPATH` environment variable pointing to the local git repository, so testing and debugging is easier.
+Developer installer sets `PYTHONPATH` environment variable pointing to the local git repository, so testing and debugging is easier. If there is a `PYTHONPATH` environment variable already set in the system variables it takes precedence over the maya variables.
 Developer installer creates a shelf called **TLC_devel** with debugging/testing/development utilities.
 
 ## Development tools
