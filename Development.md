@@ -7,12 +7,12 @@ Developer installer creates a shelf called **TLC_devel** with debugging/testing/
 
 Graphical User Interfaces (GUI) in these tools are based on Qt. Qt is integrated in Maya through PySide2 library. We use QtDesigner to develop the main layout of the graphical windows, that are later managed from python code. To ensure that we use a compatible version of QtDesigner, we should install in the development system the same version of python that Maya is using. This is python 3.9 in Maya 2023. It can be checked inside Maya executing this code:
 
-> import sys
-> print(sys.version)
+> `import sys`<br>
+> `print(sys.version)`
 
 After installing the appropriate python version, install PySide2 library for this version
 
-> pip install pyside2
+> `pip install pyside2`
 
 Once PySide2 is installed, there QtDesigner executable can be found in a folder similar to this (in Windows):
 
