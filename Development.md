@@ -5,18 +5,21 @@ Developer installer creates a shelf called **TLC_devel** with debugging/testing/
 
 ## Interface development
 
-Graphical User Interfaces (GUI) in these tools are based on Qt. Qt is integrated in Maya through PySide2 library. We use QtDesigner to develop the main layout of the graphical windows, that are later managed from python code. To ensure that we use a compatible version of QtDesigner, we should install in the development system the same version of python that Maya is using. This is python 3.9 in Maya 2023. It can be checked inside Maya executing this code:
+Graphical User Interfaces (GUI) in these tools are based on Qt. Qt is integrated in Maya through PySide2/PySide6 library. We use QtDesigner to develop the main layout of the graphical windows, that are later managed from python code. To ensure that we use a compatible version of QtDesigner, we should install in the development system the same version of python that Maya is using. This is python 3.9 in Maya 2023, or 3.11.4 in Maya 2025. It can be checked inside Maya executing this code:
 
 > `import sys`<br>
 > `print(sys.version)`
 
-After installing the appropriate python version, install PySide2 library for this version
+After installing the appropriate python version, install PySide2 library for Maya 2023/2024 or PySide6 for Maya 2025
 
 > `pip install pyside2`
 
-Once PySide2 is installed, there QtDesigner executable can be found in a folder similar to this (in Windows):
+> `pip install pyside6`
+
+Once PySide2/PySide6 is installed, the QtDesigner executable can be found in a folder similar to these (in Windows):
 
 > C:\Users\<USERNAME>\AppData\Local\Programs\Python\Python39\Lib\site-packages\PySide2\designer.exe
+> C:\Users\<USERNAME>\AppData\Local\Programs\Python\Python39\Lib\site-packages\PySide6\designer.exe
 
 It is recommended to create a link to this executable, so we can easily open the Qt Designer. From this program, we will create the .ui files for the Qt interfaces. These .ui files are used from our python code (see an example in `main/maya/python/tlc/modeling/meshcheck_ui.py`).
 
